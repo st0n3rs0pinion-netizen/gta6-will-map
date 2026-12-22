@@ -18,6 +18,7 @@
     star: '<path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/>',
     house: '<path d="M12 2.8l9.5 8.4h-2.8v9.3h-5v-6h-3.4v6h-5v-9.3H2.5z"/>',
     flag: '<path d="M5 2.5h2v19H5zM8 3.5h11l-2.6 4.2L19 12H8z"/>',
+    question: '<path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8.5L6 22v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><text x="12" y="15.2" text-anchor="middle" font-size="12" font-weight="900" font-family="Arial" fill="#fff">?</text>',
   };
   const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${SVG[k] || SVG.star}</svg>`;
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
